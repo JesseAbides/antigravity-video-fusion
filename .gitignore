@@ -1,0 +1,13 @@
+# Media files
+*.mp4
+*.mp3
+*.jpg
+*.png
+*.jpeg
+*.gif
+
+# Python environment
+__pycache__/
+*.pyc
+.env
+.venv

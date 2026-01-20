@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+- family-names: "Pendon"
+  given-names: "Jeffrey"
+title: "Antigravity Video Fusion Stack"
+version: 1.0.0
+date-released: 2026-01-20
+url: "https://github.com/pendo/photos-video-generation"
+references:
+  - type: article
+    authors:
+      - family-names: "Wei"
+        given-names: "Jiangchuan"
+      - family-names: "Yan"
+        given-names: "Shiyue"
+    title: "EchoVideo: Identity-Preserving Human Video Generation by Multimodal Feature Fusion"
+    journal: "arXiv preprint arXiv:2501.13452"
+    year: 2025
+  - type: software
+    title: "Antigravity AI Assistant Framework"
+    publisher: "DeepMind"
+    year: 2026
